@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#FC4507"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F3F3"
+textColor = "#393636"
+borderColor = "#D4D4D4"
+baseRadius = "4px"
+font = "IBM Plex Sans, Arial, sans-serif"
+
+[server]
+enableStaticServing = true
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
